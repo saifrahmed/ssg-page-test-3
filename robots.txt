@@ -1,0 +1,4 @@
+Sitemap: https://saifrahmed.github.io/ssg-page-test-3/sitemapindex.xml
+
+User-Agent: *
+Host: saifrahmed.github.io
